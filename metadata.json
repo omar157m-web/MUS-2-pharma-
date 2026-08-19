@@ -1,0 +1,6 @@
+{
+  "name": "Musculoskeletal & Analgesic Pharmacology High-Yield Study Suite",
+  "description": "Comprehensive, high-yield medical pharmacology study tables, USMLE/board exam pearls, mechanism breakdowns, and toxicity references for Opioids, NSAIDs, DMARDs, and Gout medications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
